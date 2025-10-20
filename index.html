@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Загрузка файла</title>
+  <!-- тут на всякий прописываешь еще атрибут defer, его лучше всегда ставить -->
+  <script src="script.js" defer></script>
+  <!-- если вдруг захочешь подключить стили мало ли то вот команда ниже -->
+   <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+  <label for="fileInput">Выберите файл (.txt или .csv):</label>
+  <!-- тут accept=".txt,.csv" ограничивает доступ к выбору файлов, то есть он когда кнопка нажимается в папках показывает файлы только форматов которые ты указываешь, тут можешь на другие поменять -->
+  <input type="file" id="fileInput" accept=".txt,.csv">
+  <button id="uploadBtn">Загрузить</button>
+  <!-- не обязательно в p можно и в div вывести результат разницы никакой -->
+  <div id="result"></div>  
+</body>
+</html>
